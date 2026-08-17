@@ -1,4 +1,4 @@
-# Litera — Perfil de Clientes e Vendas em Livraria Digital
+# Litera: Perfil de Clientes e Vendas em Livraria Digital
 
 Painel de Power BI para uma livraria digital (B2B e B2C) que vende
 livros e eBooks por site, telefone e mensagens.
@@ -11,7 +11,7 @@ livros e eBooks por site, telefone e mensagens.
 
 Vendas, cadastro de clientes e atendimento viviam em sistemas
 separados (loja virtual, CRM, SAC). Dava pra saber o que vendia, mas
-não pra quem — não havia como cruzar título vendido com idade,
+não pra quem: não havia como cruzar título vendido com idade,
 profissão ou canal de compra do cliente. Resultado: campanhas de
 marketing genéricas, sem segmentação nenhuma.
 
@@ -26,13 +26,13 @@ num modelo único no Power BI, com medidas em DAX para:
 - Comparativo de canal x categoria de livro
 
 Visualizações em barras, pizza e mapa de calor, com filtro cruzado
-por profissão, idade, canal e título — pra dar pra fatiar o público
+por profissão, idade, canal e título, pra dar pra fatiar o público
 de qualquer ângulo sem precisar pedir relatório novo pro BI.
 
 ## Resultado
 
 Ficou claro que o grosso da base tem entre 30 e 45 anos, concentrado
-em profissionais da educação e da área jurídica — informação que não
+em profissionais da educação e da área jurídica, informação que não
 existia antes de forma nenhuma. Isso permitiu direcionar campanha por
 profissão e canal, em vez de campanha ampla, e ajustar estoque com
 base no que cada perfil realmente compra.
