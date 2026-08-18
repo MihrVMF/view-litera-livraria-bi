@@ -56,7 +56,9 @@ base no que cada perfil realmente compra.
 
 ## Imagens
 
-*(prints do dashboard em breve)*
+![Visão E-commerce: acessos e livros mais vendidos](imagens/ecommerce.png)
+
+![Visão Vendas: progresso da meta e evolução semanal](imagens/vendas.png)
 
 ## Como Reproduzir
 
