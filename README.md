@@ -15,21 +15,38 @@ não pra quem: não havia como cruzar título vendido com idade,
 profissão ou canal de compra do cliente. Resultado: campanhas de
 marketing genéricas, sem segmentação nenhuma.
 
-## A Solução
+## Dados
 
-Um dashboard cruzando as três bases (vendas, clientes, atendimento)
-num modelo único no Power BI, com medidas em DAX para:
+- **Loja virtual**: histórico de vendas, títulos e categorias
+- **CRM**: cadastro de clientes (idade, profissão)
+- **SAC**: canal de atendimento usado em cada interação (site,
+  telefone, mensagens)
+
+## Tratamento e Modelagem
+
+Consolidação das três bases num modelo único no Power BI, com
+relacionamento entre clientes, canais, produtos e perfil demográfico.
+Medidas em DAX para:
 
 - Distribuição etária e média de idade dos clientes
 - Vendas por canal (site, telefone, mensagens)
 - Ranking dos livros mais vendidos, com corte por profissão e faixa etária
 - Comparativo de canal x categoria de livro
 
+## Tecnologias
+
+| Camada | Tecnologia |
+|---|---|
+| Modelagem | Power BI Service, DAX |
+| Fontes de dados | Excel, banco SQL |
+
+## Dashboard
+
 Visualizações em barras, pizza e mapa de calor, com filtro cruzado
 por profissão, idade, canal e título, pra dar pra fatiar o público
 de qualquer ângulo sem precisar pedir relatório novo pro BI.
 
-## Resultado
+## Principais Insights
 
 Ficou claro que o grosso da base tem entre 30 e 45 anos, concentrado
 em profissionais da educação e da área jurídica, informação que não
@@ -37,9 +54,13 @@ existia antes de forma nenhuma. Isso permitiu direcionar campanha por
 profissão e canal, em vez de campanha ampla, e ajustar estoque com
 base no que cada perfil realmente compra.
 
-## Stack
+## Imagens
 
-| Camada | Tecnologia |
-|---|---|
-| Modelagem | Power BI Service, DAX |
-| Fontes de dados | Excel, banco SQL |
+*(prints do dashboard em breve)*
+
+## Como Reproduzir
+
+Este painel foi construído no Power BI a partir de dados internos da
+loja virtual, CRM e SAC (não públicos). Não há pipeline de código
+associado — o relatório publicado acima permite exploração interativa
+completa dos filtros e visualizações.
